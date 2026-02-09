@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "about": "O mnie",
+    "skills": "Umiejętności",
+    "projects": "Projekty",
+    "chat": "AI Chat",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "greeting": "Cześć, jestem",
+    "name": "Paweł Sikora",
+    "title": "Senior iOS Developer",
+    "subtitle": "Prawie 15 lat doświadczenia w tworzeniu solidnych, zorientowanych na użytkownika aplikacji mobilnych dla sektorów medialnych, zdrowotnych i technologicznych.",
+    "cta": "Skontaktuj się",
+    "chatCta": "Zapytaj moje AI o mnie"
+  },
+  "about": {
+    "heading": "O mnie",
+    "bio1": "Jestem doświadczonym iOS developerem z prawie 15-letnim doświadczeniem w dostarczaniu solidnych i zorientowanych na użytkownika aplikacji mobilnych. Pracowałem z klientami z sektorów mediów, ochrony zdrowia i technologii — w tym Superexpress, RTÉ Ireland i ResMed.",
+    "bio2": "Biegle posługuję się zarówno Swiftem, jak i Objective-C. Potrafię efektywnie funkcjonować w interdyscyplinarnych zespołach liczących od 3 do 20 osób, często wcielając się w rolę analityka, gdy jest to wymagane.",
+    "bio3": "Pasjonuję się nowymi technologiami, optymalizacją wydajności i tworzeniem płynnych doświadczeń użytkownika."
+  },
+  "skills": {
+    "heading": "Umiejętności i technologie",
+    "languages": "Języki programowania",
+    "frameworks": "Frameworki i API",
+    "databases": "Bazy danych",
+    "tools": "Narzędzia i DevOps",
+    "maps": "Mapy i lokalizacja",
+    "soft": "Umiejętności miękkie"
+  },
+  "projects": {
+    "heading": "Kluczowe projekty",
+    "viewMore": "Zobacz więcej"
+  },
+  "chat": {
+    "heading": "Zapytaj AI o mnie",
+    "description": "Ciekawi Cię moje doświadczenie? Zapytaj mojego asystenta AI o moje umiejętności, projekty lub styl pracy.",
+    "placeholder": "Zapytaj o Pawła...",
+    "send": "Wyślij",
+    "thinking": "Myślę...",
+    "suggestedQuestions": "Sugerowane pytania:",
+    "q1": "Z jakimi technologiami pracuje Paweł?",
+    "q2": "Opowiedz o projekcie Mapall.",
+    "q3": "Jaki jest styl pracy Pawła?",
+    "q4": "Jakiego stanowiska szuka Paweł?",
+    "errorMessage": "Coś poszło nie tak. Spróbuj ponownie.",
+    "rateLimited": "Zbyt wiele zapytań. Poczekaj chwilę."
+  },
+  "contact": {
+    "heading": "Kontakt",
+    "description": "Zainteresowany współpracą? Skontaktuj się ze mną.",
+    "email": "E-mail",
+    "phone": "Telefon"
+  },
+  "footer": {
+    "copyright": "© {year} Paweł Sikora. Wszelkie prawa zastrzeżone."
+  }
+}

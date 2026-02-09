@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "chat": "AI Chat",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Paweł Sikora",
+    "title": "Senior iOS Developer",
+    "subtitle": "Nearly 15 years building robust, user-focused mobile applications across media, healthcare, and technology sectors.",
+    "cta": "Get in touch",
+    "chatCta": "Ask my AI about me"
+  },
+  "about": {
+    "heading": "About Me",
+    "bio1": "I'm a seasoned iOS developer with nearly 15 years of hands-on experience delivering robust and user-focused mobile applications. I've worked with clients across media, healthcare, and technology sectors — including Superexpress, RTÉ Ireland, and ResMed.",
+    "bio2": "I'm adept in both Swift and Objective-C, and I've demonstrated ability to function effectively within cross-disciplinary teams of 3–20 people, often stepping into the role of analyst when required.",
+    "bio3": "Passionate about emerging technologies, performance optimization, and creating seamless user experiences."
+  },
+  "skills": {
+    "heading": "Skills & Technologies",
+    "languages": "Languages",
+    "frameworks": "Frameworks & APIs",
+    "databases": "Databases",
+    "tools": "Tools & DevOps",
+    "maps": "Maps & Location",
+    "soft": "Soft Skills"
+  },
+  "projects": {
+    "heading": "Key Projects",
+    "viewMore": "View more"
+  },
+  "chat": {
+    "heading": "Ask AI About Me",
+    "description": "Curious about my experience? Ask my AI assistant anything about my skills, projects, or work style.",
+    "placeholder": "Ask something about Paweł...",
+    "send": "Send",
+    "thinking": "Thinking...",
+    "suggestedQuestions": "Suggested questions:",
+    "q1": "What technologies does Paweł work with?",
+    "q2": "Tell me about the Mapall project.",
+    "q3": "What's Paweł's work style like?",
+    "q4": "What kind of role is Paweł looking for?",
+    "errorMessage": "Something went wrong. Please try again.",
+    "rateLimited": "Too many requests. Please wait a moment."
+  },
+  "contact": {
+    "heading": "Get in Touch",
+    "description": "Interested in working together? Feel free to reach out.",
+    "email": "Email",
+    "phone": "Phone"
+  },
+  "footer": {
+    "copyright": "© {year} Paweł Sikora. All rights reserved."
+  }
+}
